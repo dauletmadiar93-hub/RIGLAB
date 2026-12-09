@@ -1,0 +1,293 @@
+[
+  {
+    "slug": "ryzen-5-7600",
+    "name": "AMD Ryzen 5 7600",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 94900,
+    "summary": "6 ядро / 12 ағын · AM5",
+    "specs": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12
+    },
+    "featured": true,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/cpu.webp",
+    "description": "AMD Ryzen 5 7600 — компьютер жинауға арналған каталог компоненті. 6 ядро / 12 ағын · AM5. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "core-i5-12400f",
+    "name": "Intel Core i5-12400F",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 62900,
+    "summary": "6 ядро / 12 ағын · LGA1700",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/cpu.webp",
+    "description": "Intel Core i5-12400F — компьютер жинауға арналған каталог компоненті. 6 ядро / 12 ағын · LGA1700. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "rtx-4060",
+    "name": "GeForce RTX 4060 8GB",
+    "brand": "NVIDIA",
+    "category": "gpu",
+    "price": 169900,
+    "summary": "8 GB GDDR6 · PCIe 4.0",
+    "specs": {
+      "vram": "8 GB",
+      "length": 250,
+      "minimum_psu": 550
+    },
+    "featured": true,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/gpu.webp",
+    "description": "GeForce RTX 4060 8GB — компьютер жинауға арналған каталог компоненті. 8 GB GDDR6 · PCIe 4.0. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "rtx-4070-super",
+    "name": "GeForce RTX 4070 SUPER",
+    "brand": "NVIDIA",
+    "category": "gpu",
+    "price": 329900,
+    "summary": "12 GB GDDR6X · PCIe 4.0",
+    "specs": {
+      "vram": "12 GB",
+      "length": 310,
+      "minimum_psu": 650
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/gpu.webp",
+    "description": "GeForce RTX 4070 SUPER — компьютер жинауға арналған каталог компоненті. 12 GB GDDR6X · PCIe 4.0. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "msi-b650m-p",
+    "name": "MSI PRO B650M-P",
+    "brand": "MSI",
+    "category": "motherboard",
+    "price": 74900,
+    "summary": "AM5 · DDR5 · mATX",
+    "specs": {
+      "socket": "AM5",
+      "memory": "DDR5",
+      "format": "mATX"
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/motherboard.webp",
+    "description": "MSI PRO B650M-P — компьютер жинауға арналған каталог компоненті. AM5 · DDR5 · mATX. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "msi-b760m-p-ddr4",
+    "name": "MSI PRO B760M-P DDR4",
+    "brand": "MSI",
+    "category": "motherboard",
+    "price": 64900,
+    "summary": "LGA1700 · DDR4 · mATX",
+    "specs": {
+      "socket": "LGA1700",
+      "memory": "DDR4",
+      "format": "mATX"
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/motherboard.webp",
+    "description": "MSI PRO B760M-P DDR4 — компьютер жинауға арналған каталог компоненті. LGA1700 · DDR4 · mATX. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "fury-ddr5-32",
+    "name": "Kingston FURY 32GB DDR5",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 49900,
+    "summary": "2 × 16 GB · DDR5",
+    "specs": {
+      "memory": "DDR5",
+      "capacity": "32 GB"
+    },
+    "featured": true,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/ram.webp",
+    "description": "Kingston FURY 32GB DDR5 — компьютер жинауға арналған каталог компоненті. 2 × 16 GB · DDR5. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "fury-ddr4-32",
+    "name": "Kingston FURY 32GB DDR4",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 32900,
+    "summary": "2 × 16 GB · DDR4",
+    "specs": {
+      "memory": "DDR4",
+      "capacity": "32 GB"
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/ram.webp",
+    "description": "Kingston FURY 32GB DDR4 — компьютер жинауға арналған каталог компоненті. 2 × 16 GB · DDR4. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "nvme-1tb",
+    "name": "RIGLAB NVMe 1TB",
+    "brand": "RIGLAB",
+    "category": "ssd",
+    "price": 36900,
+    "summary": "1 TB · M.2 NVMe",
+    "specs": {
+      "capacity": "1 TB",
+      "interface": "M.2 NVMe"
+    },
+    "featured": true,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/ssd.webp",
+    "description": "RIGLAB NVMe 1TB — компьютер жинауға арналған каталог компоненті. 1 TB · M.2 NVMe. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "nvme-2tb",
+    "name": "RIGLAB NVMe 2TB",
+    "brand": "RIGLAB",
+    "category": "ssd",
+    "price": 64900,
+    "summary": "2 TB · M.2 NVMe",
+    "specs": {
+      "capacity": "2 TB",
+      "interface": "M.2 NVMe"
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/ssd.webp",
+    "description": "RIGLAB NVMe 2TB — компьютер жинауға арналған каталог компоненті. 2 TB · M.2 NVMe. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "air-tower-120",
+    "name": "RIGLAB Air Tower 120",
+    "brand": "RIGLAB",
+    "category": "cooler",
+    "price": 16900,
+    "summary": "120 мм желдеткіш · AM5 / LGA1700",
+    "specs": {
+      "sockets": [
+        "AM5",
+        "LGA1700"
+      ],
+      "height": 155
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/cooler.webp",
+    "description": "RIGLAB Air Tower 120 — компьютер жинауға арналған каталог компоненті. 120 мм желдеткіш · AM5 / LGA1700. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "dual-tower-140",
+    "name": "RIGLAB Dual Tower 140",
+    "brand": "RIGLAB",
+    "category": "cooler",
+    "price": 29900,
+    "summary": "Қос мұнара · AM5 / LGA1700",
+    "specs": {
+      "sockets": [
+        "AM5",
+        "LGA1700"
+      ],
+      "height": 165
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/cooler.webp",
+    "description": "RIGLAB Dual Tower 140 — компьютер жинауға арналған каталог компоненті. Қос мұнара · AM5 / LGA1700. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "airflow-m",
+    "name": "RIGLAB AirFlow M",
+    "brand": "RIGLAB",
+    "category": "case",
+    "price": 32900,
+    "summary": "mATX / ATX · Mesh панель",
+    "specs": {
+      "formats": [
+        "ATX",
+        "mATX"
+      ],
+      "gpu_max": 340,
+      "cooler_max": 170
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/case.webp",
+    "description": "RIGLAB AirFlow M — компьютер жинауға арналған каталог компоненті. mATX / ATX · Mesh панель. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "compact-m",
+    "name": "RIGLAB Compact M",
+    "brand": "RIGLAB",
+    "category": "case",
+    "price": 24900,
+    "summary": "mATX · Ықшам корпус",
+    "specs": {
+      "formats": [
+        "mATX"
+      ],
+      "gpu_max": 280,
+      "cooler_max": 160
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/case.webp",
+    "description": "RIGLAB Compact M — компьютер жинауға арналған каталог компоненті. mATX · Ықшам корпус. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "power-650",
+    "name": "RIGLAB Power 650W",
+    "brand": "RIGLAB",
+    "category": "psu",
+    "price": 29900,
+    "summary": "650 W · ATX",
+    "specs": {
+      "watts": 650,
+      "format": "ATX"
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/psu.webp",
+    "description": "RIGLAB Power 650W — компьютер жинауға арналған каталог компоненті. 650 W · ATX. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  },
+  {
+    "slug": "power-500",
+    "name": "RIGLAB Power 500W",
+    "brand": "RIGLAB",
+    "category": "psu",
+    "price": 21900,
+    "summary": "500 W · ATX",
+    "specs": {
+      "watts": 500,
+      "format": "ATX"
+    },
+    "featured": false,
+    "stock": 20,
+    "active": true,
+    "image": "assets/products/psu.webp",
+    "description": "RIGLAB Power 500W — компьютер жинауға арналған каталог компоненті. 500 W · ATX. Тауар суреті иллюстрациялық түрде берілген. Техникалық параметрлерді төмендегі кестеден қараңыз."
+  }
+]

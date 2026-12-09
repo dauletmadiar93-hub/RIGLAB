@@ -1,0 +1,7 @@
+@extends('layouts.store')
+@section('title','Өз компьютеріңді құрастыр')
+@section('content')
+<section class="hero"><div class="hero-image"></div><div class="hero-copy"><p class="eyebrow">RIGLAB / PC BUILDER</p><h1>Өз компьютеріңді<br>өзің құрастыр<span>.</span></h1><p class="hero-description">Процессордан корпусқа дейін таңда.<br>Компоненттерді салыстыр. Жинағыңды сақта.</p><div class="hero-actions"><a class="btn orange" href="{{ route('builder') }}">{!! symbol('cpu',20) !!}ПК құрастыру</a><a class="btn outline" href="{{ route('catalog') }}">Каталогты ашу</a></div></div></section>
+<section class="category-section" aria-labelledby="categories-title"><div class="section-heading"><h2 id="categories-title">Компонент санаттары</h2><a class="sub-link" href="{{ route('catalog') }}">Барлық тауарлар</a></div><div class="category-grid">@foreach(CATEGORIES as $key=>$label)<a class="category-card" href="{{ route('catalog',['category'=>$key]) }}"><img src="{{ asset('assets/products/'.$key.'.webp') }}" alt="" loading="lazy"><span>{{ $label }}</span></a>@endforeach</div></section>
+<section class="products-section"><div class="section-heading"><div><h2>Жинағыңа арналған компоненттер</h2><p>Процессор, видеокарта, жад және SSD.</p></div><a class="sub-link" href="{{ route('builder') }}">Жинақтаушыны ашу</a></div><div class="product-grid">@foreach($products as $product)@include('store.card')@endforeach</div></section>
+@endsection

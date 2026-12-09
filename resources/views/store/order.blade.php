@@ -1,0 +1,5 @@
+@extends('layouts.store')
+@section('title','Тапсырысқа өтінім')
+@section('content')
+<div class="page-heading"><div><p class="eyebrow">RIGLAB / ORDER</p><h1>Өтінім №{{ $order->id }}</h1><p class="muted">{{ $order->created_at->format('d.m.Y H:i') }}</p></div><span class="order-status">Жаңа</span></div><div class="order-layout"><section class="panel"><h2>Тапсырыс құрамы</h2>@foreach($order->items as $line)<div class="order-line"><div><strong>{{ $line->name }}</strong><p class="muted">{{ $line->quantity }} дана × {{ money($line->unit_price) }}</p></div><strong>{{ money($line->quantity*$line->unit_price) }}</strong></div>@endforeach<div class="total-row"><span>Жалпы сома</span><strong>{{ money($order->total) }}</strong></div></section><aside class="panel"><h2>Байланыс деректері</h2><p>{{ $order->customer_name }}</p><p>{{ $order->phone }}</p><p>{{ $order->city }}</p><p>{{ $order->address }}</p><p class="builder-scope">Оқу өтінімі. Онлайн төлем жүргізілмеді.</p><a class="btn outline full" href="{{ route('account') }}">Жеке кабинетке өту</a></aside></div>
+@endsection
